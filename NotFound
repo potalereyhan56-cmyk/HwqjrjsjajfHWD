@@ -40,7 +40,7 @@
     {
       "protocol": "hysteria",
       "settings": {
-        "address": "proxy-ind.dripwire.cc",
+        "address": "proxy-br.dripwire.cc",
         "port": 443,
         "version": 2
       },
@@ -55,7 +55,7 @@
           "alpn": [
             "h3"
           ],
-          "serverName": "proxy-ind.dripwire.cc",
+          "serverName": "proxy-br.dripwire.cc",
           "show": false
         },
         "finalmask": {
