@@ -1,5 +1,5 @@
 {
-  "remarks": "Rextron LOCKED-HWD",
+  "remarks": "Rextron LOCKED-DOWN",
   "inbounds": [
     {
       "listen": "127.0.0.1",
@@ -40,13 +40,13 @@
     {
       "protocol": "hysteria",
       "settings": {
-        "address": "proxy-br.dripwire.cc",
+        "address": "proxy-sg.dripwire.cc",
         "port": 443,
         "version": 2
       },
       "streamSettings": {
         "hysteriaSettings": {
-          "auth": "2771696955:57f02232fc745e7e",
+          "auth": "8138428164:57f02232fc745e7e",
           "version": 2
         },
         "network": "hysteria",
@@ -55,7 +55,7 @@
           "alpn": [
             "h3"
           ],
-          "serverName": "proxy-br.dripwire.cc",
+          "serverName": "proxy-sg.dripwire.cc",
           "show": false
         },
         "finalmask": {
